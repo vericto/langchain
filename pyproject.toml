@@ -44,10 +44,10 @@ sql = [
 
 [project.urls]
 Homepage = "https://vericto.com"
-Documentation = "https://github.com/vericto/langchain-vericto#readme"
-Repository = "https://github.com/vericto/langchain-vericto"
-Issues = "https://github.com/vericto/langchain-vericto/issues"
-Changelog = "https://github.com/vericto/langchain-vericto/blob/main/CHANGELOG.md"
+Documentation = "https://github.com/vericto/langchain#readme"
+Repository = "https://github.com/vericto/langchain"
+Issues = "https://github.com/vericto/langchain/issues"
+Changelog = "https://github.com/vericto/langchain/blob/main/CHANGELOG.md"
 
 [dependency-groups]
 test = [
