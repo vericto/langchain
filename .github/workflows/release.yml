@@ -2,7 +2,7 @@
 #
 # PyPI trusted publishing (OIDC): no API token is stored anywhere. Before the first
 # tag, add a "pending publisher" on https://pypi.org/manage/account/publishing/ with
-#   PyPI project name: langchain-vericto   owner: vericto   repository: langchain-vericto
+#   PyPI project name: langchain-vericto   owner: vericto   repository: langchain
 #   workflow name: release.yml             environment name: pypi
 # and create the `pypi` environment in the repository settings (required
 # reviewers vericto and donkan168, deployments from v* tags only).
@@ -43,7 +43,7 @@ jobs:
         run: |
           set -euo pipefail
           asset=vericto-cli-x86_64-unknown-linux-musl.tar.xz
-          base="https://github.com/vericto/vericto-cli/releases/download/v$VERICTO_CLI_VERSION"
+          base="https://github.com/vericto/cli/releases/download/v$VERICTO_CLI_VERSION"
           dir="$RUNNER_TEMP/vericto-cli"
           mkdir -p "$dir"
           cd "$dir"

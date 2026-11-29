@@ -197,7 +197,7 @@ environment variable.
 another one per call). `VerictoSQLDatabase` takes every `SQLDatabase` argument,
 `dialect` (default: the engine's), `on_block` (`"return"`, default, or `"raise"`
 to raise `vericto.VerictoBlocked`), and `context` / `end_user` for business
-policies (see the [Vericto SDK](https://github.com/vericto/vericto-python#readme)).
+policies (see the [Vericto SDK](https://github.com/vericto/python-sdk#readme)).
 
 Call `close()` on either object when you are done: it stops the local
 `vericto serve` process (offline) or closes the HTTP pool (online). A guard
