@@ -29,8 +29,8 @@ Contributions that belong elsewhere:
 ## Getting started
 
 ```bash
-git clone https://github.com/<you>/langchain-vericto.git
-cd langchain-vericto
+git clone https://github.com/<you>/langchain.git
+cd langchain
 uv sync                  # Python 3.11+; uv.lock pins every tool
 make test
 ```
