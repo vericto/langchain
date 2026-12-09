@@ -31,6 +31,15 @@ All notable changes to this package are documented here. The format follows
   Actions event policy does not allow is noticed the next day instead of after
   days of silently blocked pull requests.
 
+## [0.1.1] - 2026-12-09
+
+**Republished.** `langchain-vericto` 0.1.0 was uploaded to PyPI on 2026-11-15
+and disappeared from the index on 2026-12-07, together with the other two
+Vericto Python packages: `pypi.org/simple/langchain-vericto/` returns 404, which
+is a deleted project and not a quarantined one. PyPI never lets a filename be
+reused, even after a project is deleted and recreated, so 0.1.0 cannot be
+uploaded again. No change to the integration.
+
 ## [0.1.0] - 2026-11-15
 
 First release.
